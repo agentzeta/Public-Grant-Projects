@@ -1,0 +1,3 @@
+# ModelCheck Finance
+A clean, synthetic spreadsheet-audit benchmark demonstration for financial model evaluation. It is not an existing proprietary Phoenix product and contains no confidential client data. Given a small JSON workbook, a candidate auditor detects arithmetic inconsistency, recomputes baseline and scenario values, and reports the affected fields. 
+Run: python3 benchmark.py. The built-in example is a deterministic toy, not an evaluated model or expert-validated dataset. Future proposed work: expert-authored and independently adjudicated spreadsheet tasks, hidden heldout data, formula errors, sensitivity checks, unsupported findings, cost/time and abstention metrics. No real investment advice or claim of finance model accuracy. 
