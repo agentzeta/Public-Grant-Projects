@@ -34,7 +34,7 @@
 | **`DealDrift Bench`** *(Proposed Fellowship Project)* | **60 dynamic deals · ~200 checkpoints** with deterministic formula + authority grading + RL reward layer | Tests **temporal authority, surgical workbook deltas, negative controls, and calibrated abstention** |
 
 ---
-MIT License No Claude MITNC
+MIT No Claude License MITNC
 
 Copyright (c) 2026 Arifa Khan
 
